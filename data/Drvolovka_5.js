@@ -1,0 +1,1 @@
+var json_Drvolovka_5 = {"type":"FeatureCollection","name":"Drvolovka_5","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":null,"Drvolovka":"Drvolovka"},"geometry":{"type":"Point","coordinates":[14.368605557387642,46.219659623190665]}}]}
